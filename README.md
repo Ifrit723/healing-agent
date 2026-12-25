@@ -2,21 +2,19 @@
 
 A Python decorator that catches a runtime error, asks an AI model for three different fixes, scores them, applies the best one, and shows the comparison in a dashboard.
 
-This was our final-year team project at VIT. It extends the open source [healing-agent](https://github.com/matebenyovszky/healing-agent) by Máté Benyovszky.
+**By Aryan Kale.** Final-year team project at VIT.
 
-## What we added
+It extends the open source [healing-agent](https://github.com/matebenyovszky/healing-agent) by Máté Benyovszky.
 
-The original project (version 0.2.6) provides the `@healing_agent` decorator, error capture, AI provider support, backups and single-fix repair. On top of it, we added:
+## What this version adds
+
+The original project (version 0.2.6) provides the `@healing_agent` decorator, error capture, AI provider support, backups and single-fix repair. This version adds:
 
 - **Multi-strategy repair** (`healing_agent/multi_strategy/`): conservative, creative and focused fixes generated in parallel, run in separate processes, scored and compared in a tournament
 - **Dashboard** (`healing_agent/dashboard/`): scores, code differences, estimated complexity and a plain-English explanation of each fix
 - **Rethink server** (`healing_agent/server.py`): asks for a new fix that follows your own goal
 - **Tests** (`tests/`): unit and property-based tests for the new parts
 - Changes to the Ollama connection and to how a fixed function is written back to the file
-
-## My part
-
-I worked mainly on the frontend and the recalculation. My teammates built most of the backend.
 
 ## How It Works
 
